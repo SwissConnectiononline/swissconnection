@@ -287,7 +287,8 @@
     "aboutUs": "Über uns",
     "privacyPolicy": "Datenschutz",
     "termsOfService": "Nutzungsbedingungen",
-    "copyright": "\u00a9 {year} The Swiss Connection. Alle Rechte vorbehalten."
+    "copyright": "\u00a9 {year} The Swiss Connection. Alle Rechte vorbehalten.",
+    "credit": "Entwickelt von Louis Henrich, KI-Berater in Zürich"
   },
   "languageNames": {
     "uk": "Ukrainisch",

@@ -287,7 +287,8 @@
     "aboutUs": "Про нас",
     "privacyPolicy": "Політика конфіденційності",
     "termsOfService": "Умови використання",
-    "copyright": "\u00a9 {year} The Swiss Connection. Всі права захищені."
+    "copyright": "\u00a9 {year} The Swiss Connection. Всі права захищені.",
+    "credit": "Розробка: Louis Henrich, консультант з ШІ у Цюриху"
   },
   "languageNames": {
     "uk": "Українська",

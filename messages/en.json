@@ -289,7 +289,8 @@
     "aboutUs": "About Us",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
-    "copyright": "\u00a9 {year} The Swiss Connection. All rights reserved."
+    "copyright": "\u00a9 {year} The Swiss Connection. All rights reserved.",
+    "credit": "Built by Louis Henrich, AI consultant in Zurich"
   },
   "languageNames": {
     "uk": "Ukrainian",

@@ -287,7 +287,8 @@
     "aboutUs": "Chi siamo",
     "privacyPolicy": "Informativa sulla privacy",
     "termsOfService": "Termini di servizio",
-    "copyright": "\u00a9 {year} The Swiss Connection. Tutti i diritti riservati."
+    "copyright": "\u00a9 {year} The Swiss Connection. Tutti i diritti riservati.",
+    "credit": "Realizzato da Louis Henrich, consulente IA a Zurigo"
   },
   "languageNames": {
     "uk": "Ucraino",

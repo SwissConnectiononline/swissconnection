@@ -1,10 +1,11 @@
 "use client";
 
 import { Link } from "@/i18n/navigation";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 export function Footer() {
   const t = useTranslations("footer");
+  const locale = useLocale();
   const tc = useTranslations("categories");
 
   return (
@@ -98,6 +99,14 @@ export function Footer() {
 
         <div className="mt-8 pt-8 border-t border-surface-border text-center text-sm text-text-secondary">
           <p>{t("copyright", { year: new Date().getFullYear() })}</p>
+          <p className="mt-2">
+            <a
+              href={locale === "de" ? "https://louishenrich.com/de/" : "https://louishenrich.com/"}
+              className="hover:text-text-primary"
+            >
+              {t("credit")}
+            </a>
+          </p>
         </div>
       </div>
     </footer>
